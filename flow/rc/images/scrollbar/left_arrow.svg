@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="12px" height="18px" viewBox="0 0 6 9" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>left_arrow</title>
+    <g id="left_arrow" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" fill-opacity="0.812">
+        <polygon id="Triangle" fill="#FFFFFF" transform="translate(3.000000, 4.500000) scale(-1, 1) rotate(-270.000000) translate(-3.000000, -4.500000) " points="3 2.5 6.5 6.5 -0.5 6.5"></polygon>
+    </g>
+</svg>

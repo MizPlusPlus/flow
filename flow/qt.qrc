@@ -1,0 +1,25 @@
+<RCC>
+	<qresource prefix="/qt/etc">
+		<file>qt.conf</file>
+	</qresource>
+	<qresource>
+		<file>rc/data/eos_fix_lib.csv</file>
+		<file>rc/qss/global.qss</file>
+		<file>rc/images/icon.png</file>
+		<file>rc/images/combobox/down_arrow.svg</file>
+		<file>rc/images/combobox/down_arrow_disabled.svg</file>
+		<file>rc/images/scrollbar/down_arrow.svg</file>
+		<file>rc/images/scrollbar/down_arrow_disabled.svg</file>
+		<file>rc/images/scrollbar/left_arrow.svg</file>
+		<file>rc/images/scrollbar/left_arrow_disabled.svg</file>
+		<file>rc/images/scrollbar/right_arrow.svg</file>
+		<file>rc/images/scrollbar/right_arrow_disabled.svg</file>
+		<file>rc/images/scrollbar/up_arrow.svg</file>
+		<file>rc/images/scrollbar/up_arrow_disabled.svg</file>
+		<file>rc/images/tree/branch_closed.svg</file>
+		<file>rc/images/tree/branch_closed-on.svg</file>
+		<file>rc/images/tree/branch_open.svg</file>
+		<file>rc/images/tree/branch_open-on.svg</file>
+		<file>rc/images/ui/transparent.png</file>
+	</qresource>
+</RCC>

@@ -1,0 +1,316 @@
+QToolTip {
+    border: 0.9px solid #3e3e42;
+    background-color: #2d2d2d;
+    border-radius: 3px;
+    color: #dcdcdc;
+}
+
+QWidget {
+    color: #dcdcdc;
+    background-color: #1e1e1e;
+    selection-background-color: #004776;
+    selection-color: #dcdcdc;
+    background-clip: border;
+    border-image: none;
+    border: none;
+    outline: 0;
+    font-size: 12px;
+}
+
+QLabel {
+    background: transparent;
+}
+
+QLineEdit,
+QComboBox,
+QTextEdit {
+    background: #141414;
+    margin: 3px 3px 3px 3px;
+}
+
+QListWidget {
+    background-color: #252526;
+}
+
+QWidget#title {
+    color: #999999;
+    background: #282828;
+    padding: 3px 3px 3px 3px;
+    margin: 0px 0px 0px 0px;
+    font-size: 13px;
+}
+
+QLabel#time {
+    background: transparent;
+    margin: 3px 3px 3px 3px;
+    font-size: 32px;
+}
+
+QLabel#ltc {
+    color: #777777;
+    background: transparent;
+    margin: 3px 3px 3px 3px;
+    font-size: 20px;
+}
+
+flow--TimelineView,
+flow--TrackView {
+    background: #141414;
+}
+
+QScrollBar:horizontal {
+    height: 15px;
+    margin: 3px 15px 3px 15px;
+    border: 0.9px transparent #2A2929;
+    border-radius: 3.9px;
+    background-color: #2A2929;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #605F5F;
+    min-width: 64px;
+    border-radius: 3.9px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #d2d2d2;
+}
+
+QScrollBar::handle:horizontal:disabled {
+    background-color: #2A2929;
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::add-line:horizontal:hover,
+QScrollBar::add-line:horizontal:on,
+QScrollBar::sub-line:horizontal,
+QScrollBar::sub-line:horizontal:hover,
+QScrollBar::sub-line:horizontal:on {
+    width: 6.6px;
+    height: 9.9px;
+}
+
+QScrollBar::add-line:horizontal {
+    margin: 0px 3px 0px 3px;
+    border-image: url(:/rc/images/scrollbar/right_arrow_disabled.svg);
+    subcontrol-position: right;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::sub-line:horizontal {
+    margin: 0px 3px 0px 3px;
+    border-image: url(:/rc/images/scrollbar/left_arrow_disabled.svg);
+    subcontrol-position: left;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::add-line:horizontal:hover,
+QScrollBar::add-line:horizontal:on {
+    border-image: url(:/rc/images/scrollbar/right_arrow.svg);
+    subcontrol-position: right;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::sub-line:horizontal:hover,
+QScrollBar::sub-line:horizontal:on {
+    border-image: url(:/rc/images/scrollbar/left_arrow.svg);
+    subcontrol-position: left;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::up-arrow:horizontal,
+QScrollBar::down-arrow:horizontal {
+    background: none;
+}
+
+QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:horizontal {
+    background: none;
+}
+
+QScrollBar:vertical {
+    background-color: #2A2929;
+    width: 15px;
+    margin: 15px 3px 15px 3px;
+    border: 0.9px transparent #2A2929;
+    border-radius: 3.9px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #605F5F;
+    min-height: 64px;
+    border-radius: 3.9px;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::add-line:vertical:hover,
+QScrollBar::add-line:vertical:on,
+QScrollBar::sub-line:vertical,
+QScrollBar::sub-line:vertical:hover,
+QScrollBar::sub-line:vertical:on {
+    height: 6.6px;
+    width: 9.9px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #d2d2d2;
+}
+
+QScrollBar::handle:vertical:disabled {
+    background-color: #2A2929;
+}
+
+QScrollBar::sub-line:vertical {
+    margin: 3px 0px 3px 0px;
+    border-image: url(:/rc/images/scrollbar/up_arrow_disabled.svg);
+    subcontrol-position: top;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::add-line:vertical {
+    margin: 3px 0px 3px 0px;
+    border-image: url(:/rc/images/scrollbar/down_arrow_disabled.svg);
+    subcontrol-position: bottom;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::sub-line:vertical:hover,
+QScrollBar::sub-line:vertical:on {
+    border-image: url(:/rc/images/scrollbar/up_arrow.svg);
+    subcontrol-position: top;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::add-line:vertical:hover,
+QScrollBar::add-line:vertical:on {
+    border-image: url(:/rc/images/scrollbar/down_arrow.svg);
+    subcontrol-position: bottom;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::up-arrow:vertical,
+QScrollBar::down-arrow:vertical {
+    background: none;
+}
+
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+QComboBox::down-arrow {
+    image: url(:/rc/images/combobox/down_arrow.svg);
+}
+
+QComboBox::down-arrow:disabled {
+    image: url(:/rc/images/combobox/down_arrow_disabled.svg);
+}
+
+QComboBox:hover,
+QPushButton:focus,
+QAbstractSpinBox:hover,
+QLineEdit:hover,
+QTextEdit:hover,
+QPlainTextEdit:hover,
+QAbstractView:hover,
+QTreeView:hover,
+QCheckBox:hover,
+QCheckBox:focus,
+QRadioButton:hover,
+QRadioButton:focus {
+    border: none;
+    color: #dcdcdc;
+}
+
+QPushButton:hover {
+    border: none;
+    color: #dcdcdc;
+    background-color: #163b60;
+}
+
+QPushButton {
+    background-color: #282828;
+    border-radius: 3px;
+    padding: 3px;
+}
+
+QTreeView,
+QListView {
+    border: none;
+    background: transparent;
+}
+
+QTreeView:branch:selected,
+QTreeView:branch:hover {
+    background: url(:/rc/images/ui/transparent.png);
+}
+
+QTreeView::branch:has-siblings:!adjoins-item {
+    border-image: url(:/rc/images/ui/transparent.png);
+}
+
+QTreeView::branch:has-siblings:adjoins-item {
+    border-image: url(:/rc/images/ui/transparent.png);
+}
+
+QTreeView::branch:!has-children:!has-siblings:adjoins-item {
+    border-image: url(:/rc/images/ui/transparent.png);
+}
+
+QTreeView::branch:has-children:!has-siblings:closed,
+QTreeView::branch:closed:has-children:has-siblings {
+    image: url(:/rc/images/tree/branch_closed.svg);
+}
+
+QTreeView::branch:open:has-children:!has-siblings,
+QTreeView::branch:open:has-children:has-siblings {
+    image: url(:/rc/images/tree/branch_open.svg);
+}
+
+QTreeView::branch:has-children:!has-siblings:closed:hover,
+QTreeView::branch:closed:has-children:has-siblings:hover {
+    image: url(:/rc/images/tree/branch_closed-on.svg);
+}
+
+QTreeView::branch:open:has-children:!has-siblings:hover,
+QTreeView::branch:open:has-children:has-siblings:hover {
+    image: url(:/rc/images/tree/branch_open-on.svg);
+}
+
+QListView::item:!selected:hover,
+QTreeView::item:!selected:hover {
+    background: #282828;
+    color: #dcdcdc
+}
+
+QListView::item:selected:hover,
+QTreeView::item:selected:hover,
+QTableView::item:selected:active,
+QTreeView::item:selected:active,
+QListView::item:selected:active {
+    background: #004776;
+    color: #dcdcdc;
+}
+
+QTableView::item:pressed,
+QListView::item:pressed,
+QTreeView::item:pressed {
+    background: #333333;
+    color: #dcdcdc;
+}
+
+QMenuBar::item {
+    padding: 5px 5px 5px 5px;
+    background: transparent;
+    border: none;
+}
+
+QWidget::disabled,
+QMenu::item:disabled,
+QLineEdit[readOnly="true"] {
+    color: #707070;
+}
+
+QCheckBox::indicator::disabled {
+    background: #141414;
+}
