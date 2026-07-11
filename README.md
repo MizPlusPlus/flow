@@ -1,9 +1,9 @@
 # flow
 An open source OSC timeline & matrix playback app for Windows and macOS
 <br><br>
-🎥<a href="https://youtu.be/K4ykI4kBrSg">Demo Video</a>
+🎥 <a href="https://youtu.be/K4ykI4kBrSg">Demo Video</a>
 <br><br>
-🔗<a href="https://github.com/MizPlusPlus/flow/releases">Download</a>
+🔗 <a href="https://github.com/MizPlusPlus/flow/releases">Download</a>
 <br><br>
 - Send Custom OSC (UDP & TCP) with Sequences, Tracks, Layers, & Keyframes
 - Live Scrubbing
