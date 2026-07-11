@@ -1,7 +1,7 @@
 # flow
 An open source OSC timeline & matrix playback app for Windows and macOS
 <br><br>
-🎥 <a href="https://youtu.be/K4ykI4kBrSg">Demo Video</a>
+🎥 <a href="https://youtu.be/NN3u7GnNVfk">Demo Video</a>
 <br><br>
 🔗 <a href="https://github.com/MizPlusPlus/flow/releases">Download</a>
 <br><br>
